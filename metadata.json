@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Twin",
+  "description": "Autonomous Project Digital Twin Governance Platform with a 5-layer architecture and specialized AI PMO consultants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
